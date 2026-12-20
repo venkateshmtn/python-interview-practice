@@ -18,3 +18,5 @@ This repository contains my Python learning exercises.
 
 \- Git and GitHub
 
+Project focus: AI Engineer interview preparation
+
