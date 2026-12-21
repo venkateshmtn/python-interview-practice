@@ -20,3 +20,4 @@ This repository contains my Python learning exercises.
 
 Project focus: AI Engineer and Python interview preparation
 
+Working on an AI chatbot feature.
